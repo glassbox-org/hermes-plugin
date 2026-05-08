@@ -12,7 +12,7 @@ requires-python = ">=3.11"
 authors = [{ name = "JMR Digital" }]
 keywords = ["hermes", "glassbox", "agent", "ai-act"]
 dependencies = [
-  "glassbox-sdk>=0.1,<0.2",
+  "glassbox-py>=0.1,<0.2",
 ]
 
 [project.optional-dependencies]
